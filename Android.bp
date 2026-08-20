@@ -39,6 +39,17 @@ libbpf_prog {
 }
 
 libbpf_prog {
+    name: "observatoryCpu.bpf",
+    srcs: ["observatoryCpu.c"],
+    header_libs: [
+        "android_bpf_defs",
+        "bpf_prog_headers",
+        "libcutils_headers",
+    ],
+    relative_install_path: "observatorycpu",
+}
+
+libbpf_prog {
     name: "fuseMedia.bpf",
     srcs: ["fuseMedia.c"],
     header_libs: [
